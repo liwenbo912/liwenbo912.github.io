@@ -125,6 +125,7 @@ pre { white-space: pre-wrap; overflow-wrap: anywhere; font-size: .81rem; margin-
 .affiliation { color: var(--secondary); font-weight: 550; margin-bottom: .35rem; }
 .entry p, .awards li { font-size: .94rem; }
 .text-link { margin-top: .45rem; font-size: .875rem; }
+.project-links { display: flex; flex-wrap: wrap; gap: 0 1.1rem; }
 .awards li { display: grid; grid-template-columns: 5rem 1fr; gap: .65rem; align-items: baseline; padding: .65rem 0; border-bottom: 1px solid var(--line); }
 footer { border-top: 1px solid var(--line); background: var(--surface); }
 .foot { padding-block: 1.5rem; display: flex; justify-content: space-between; gap: .5rem; font-size: .78rem; color: var(--muted); }
