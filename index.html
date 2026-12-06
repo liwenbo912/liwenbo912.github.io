@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fefffe">
+  <title>Wenbo Li | Robotics &amp; Machine Learning</title>
+  <meta name="description" content="Wenbo Li studies computer science at the University of Hong Kong and researches robot learning with human muscle signals at the InfoBodied AI Lab.">
+  <link rel="icon" href="./assets/monogram.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./main.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <div class="bar">
+      <a class="brand" href="#about">Wenbo Li</a>
+      <nav id="navigation" aria-label="Main navigation">
+        <a href="#about" aria-current="page">About</a>
+        <a href="./publications.html">Publications</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="./cv.html">CV</a>
+      </nav>
+      <button class="control theme" type="button" aria-label="Switch theme" title="Switch theme" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true" class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+        <svg viewBox="0 0 24 24" aria-hidden="true" class="moon"><path d="M20.5 13a8.5 8.5 0 0 1-9.6-9.6A8.6 8.6 0 1 0 20.5 13Z"/></svg>
+      </button>
+      <button class="control menu" type="button" aria-label="Open menu" aria-controls="navigation" aria-expanded="false" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <div class="page home" id="about">
+      <aside class="profile" aria-labelledby="name">
+        <a class="portrait" href="./assets/profile/wenbo-li.jpg" aria-label="View Wenbo Li’s portrait">
+          <img src="./assets/profile/wenbo-li.jpg" width="256" height="256" alt="Wenbo Li outdoors in the snow">
+        </a>
+        <h1 id="name">Wenbo Li</h1>
+        <p class="role">Computer Science Undergraduate</p>
+        <p class="school">The University of Hong Kong</p>
+        <div class="contact">
+          <a href="mailto:u3612863@connect.hku.hk" aria-label="Email" title="Email"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg></a>
+          <a href="https://github.com/liwenbo912" aria-label="GitHub" title="GitHub"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-4 .9-4-2-6-2m12 5v-3.5c0-1 .1-1.4-.6-2 3.1-.4 6.3-1.5 6.3-7A5.3 5.3 0 0 0 19.3 6a5 5 0 0 0-.1-3.5S18 2 15.6 3.8a12 12 0 0 0-7.2 0C6 2 4.8 2.5 4.8 2.5A5 5 0 0 0 4.7 6a5.3 5.3 0 0 0-1.4 3.5c0 5.5 3.2 6.6 6.3 7-.5.5-.7 1-.6 2V22"/></svg></a>
+          <a href="https://www.linkedin.com/in/wenbo-benny-li/" aria-label="LinkedIn" title="LinkedIn"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7 10v7m0-11v1m4 10v-7m0 3c0-4 6-4 6 0v4"/></svg></a>
+          <a href="./assets/profile/Wenbo_Li_Resume.pdf" aria-label="Open CV (PDF)" title="Open CV (PDF)"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2.5h8l4 4V21H6z"/><path d="M14 3v5h4M9 12h6m-6 4h6"/></svg></a>
+        </div>
+        <section class="interests"><h2>Research Interests</h2>
+          <ul><li>Robot learning</li><li>Embodied AI</li><li>Multimodal learning</li></ul>
+        </section>
+      </aside>
+      <div class="content">
+        <section aria-labelledby="bio"><h2 id="bio">About</h2>
+          <p>I am a computer science undergraduate at the University of Hong Kong and a research assistant in the InfoBodied AI Lab.</p>
+          <p>I study how robots can learn from the people who operate them. My work on <a href="https://arxiv.org/abs/2611.39508">Robo-EMG</a> explores how signals from a human operator’s muscles can help train a robot to manipulate objects.</p>
+          <p>In spring 2026, I spent a semester at the University of Edinburgh studying computer vision, natural language processing, and operating systems.</p>
+        </section>
+        <section id="research" aria-labelledby="publication"><div class="section-heading"><h2 id="publication">Selected Publications</h2><a href="./publications.html">View all</a></div>
+          <article class="paper">
+          <img class="paper-figure" src="./assets/robo-emg.webp" width="420" height="531" alt="Robo-EMG teleoperation setup and breakdown of the 5,500 real-world and simulated demonstrations.">
+          <div class="paper-text">
+            <h3><a href="https://arxiv.org/abs/2611.39508">Robo-EMG: A Teleoperator EMG Dataset for Learning Robot Manipulation Policies</a></h3>
+            <p class="authors">Anupam Pani, <strong>Wenbo Li</strong>, Jiahao Zhang, Yuxian Li, Huang Jiangzixuan, Agastya Krish Baliga, Yanchao Yang</p>
+            <p class="venue">arXiv preprint · 2026</p>
+            <p>We paired 5,500 robot demonstrations with operators’ muscle signals. Training with these signals improved average success on nine real-world tasks from 40.9% to 58.9%.</p>
+            <div class="paper-links"><a href="https://arxiv.org/abs/2611.39508"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 3.5h13a2 2 0 0 1 2 2v15H6a3 3 0 0 1-3-3v-12a2 2 0 0 1 1-2Zm-.6 14c.3-.9 1.1-1.5 2.6-1.5h13M7 7h8"/></svg> arXiv</a><a href="https://arxiv.org/pdf/2611.39508"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2.5h8l4 4V21H6z"/><path d="M14 3v5h4M9 12h6m-6 4h6"/></svg> PDF</a>
+              <details id="citation"><summary><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m8 7-5 5 5 5m8-10 5 5-5 5m-3-13-3 16"/></svg> BibTeX</summary>
+                <div class="citation-box"><button type="button" hidden id="copy">Copy citation</button><span class="sr" role="status" id="copy-status"></span><pre><code id="bibtex">@misc{pani2026roboemg,
+  title = {{Robo-EMG}: A Teleoperator EMG Dataset for Learning Robot Manipulation Policies},
+  author = {Anupam Pani and Wenbo Li and Jiahao Zhang and Yuxian Li and Huang Jiangzixuan and Agastya Krish Baliga and Yanchao Yang},
+  year = {2026},
+  eprint = {2611.39508},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.RO},
+  url = {https://arxiv.org/abs/2611.39508}
+}</code></pre></div>
+              </details>
+            </div>
+          </div>
+        </article>
+        </section>
+        <section aria-labelledby="news"><h2 id="news">News</h2>
+          <ul class="news">
+          <li><time datetime="2026-11">2026-11</time><p>Our <a href="https://arxiv.org/abs/2611.39508">Robo-EMG preprint</a> is available on arXiv.</p></li>
+          <li><time datetime="2026-06">2026-06</time><p>I joined HKU’s InfoBodied AI Lab as a research assistant.</p></li>
+          <li><time datetime="2026-01">2026-01</time><p>I began an exchange semester at the University of Edinburgh.</p></li>
+        </ul>
+        </section>
+      </div>
+    </div>
+    <div id="experience" class="page secondary">
+      <section><h1>Experience</h1>
+        <article class="entry"><p class="label">Jun 2026 – Present</p><h3>Research Assistant</h3><p class="affiliation">InfoBodied AI Lab · The University of Hong Kong</p><p>I collect teleoperation demonstrations and study how the timing of muscle activity relates to robot actions. I also help train vision-language-action policies with EMG supervision.</p></article>
+        <article class="entry"><p class="label">Feb 2025 – Present</p><h3>Student Teaching Assistant</h3><p class="affiliation">The University of Hong Kong</p><p>I lead weekly C and C++ programming clinics for COMP2113, helping students debug their programs and work through course concepts.</p></article>
+      </section>
+    </div>
+    <div id="projects" class="page secondary">
+      <section><h1>Selected Projects</h1>
+        <article class="entry"><p class="label">Computer vision · HKU COMP3314</p><h3>Classical image classification</h3><p>I combined DAISY, HOG, and HSV features with a support vector machine. The classifier reached 74% accuracy on CIFAR-10 and placed third in the course challenge.</p></article>
+        <article class="entry"><p class="label">Network programming · Java</p><h3>BigTwo</h3><p>A four-player card game with multithreaded socket communication and an event-driven graphical interface.</p><a class="text-link" href="https://github.com/liwenbo912/BigTwo"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-4 .9-4-2-6-2m12 5v-3.5c0-1 .1-1.4-.6-2 3.1-.4 6.3-1.5 6.3-7A5.3 5.3 0 0 0 19.3 6a5 5 0 0 0-.1-3.5S18 2 15.6 3.8a12 12 0 0 0-7.2 0C6 2 4.8 2.5 4.8 2.5A5 5 0 0 0 4.7 6a5.3 5.3 0 0 0-1.4 3.5c0 5.5 3.2 6.6 6.3 7-.5.5-.7 1-.6 2V22"/></svg> Source code</a></article>
+      </section>
+    </div>
+  </main>
+  <footer><div class="foot"><span>© 2026 Wenbo Li</span><span>Hong Kong</span></div></footer>
+</body>
+</html>

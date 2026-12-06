@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fefffe">
+  <title>Publications | Wenbo Li</title>
+  <meta name="description" content="Publications and preprints by Wenbo Li, including the Robo-EMG dataset for robot manipulation.">
+  <link rel="icon" href="./assets/monogram.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./main.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <div class="bar">
+      <a class="brand" href="./index.html#about">Wenbo Li</a>
+      <nav id="navigation" aria-label="Main navigation">
+        <a href="./index.html#about">About</a>
+        <a href="./publications.html" aria-current="page">Publications</a>
+        <a href="./index.html#experience">Experience</a>
+        <a href="./index.html#projects">Projects</a>
+        <a href="./cv.html">CV</a>
+      </nav>
+      <button class="control theme" type="button" aria-label="Switch theme" title="Switch theme" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true" class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+        <svg viewBox="0 0 24 24" aria-hidden="true" class="moon"><path d="M20.5 13a8.5 8.5 0 0 1-9.6-9.6A8.6 8.6 0 1 0 20.5 13Z"/></svg>
+      </button>
+      <button class="control menu" type="button" aria-label="Open menu" aria-controls="navigation" aria-expanded="false" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </header>
+  <main id="main" class="secondary publication-list" tabindex="-1">
+      <h1>Publications</h1>
+      <section aria-labelledby="preprints"><h2 id="preprints">Preprints</h2>
+        <article id="robo-emg" class="paper">
+          <img class="paper-figure" src="./assets/robo-emg.webp" width="420" height="531" alt="Robo-EMG teleoperation setup and breakdown of the 5,500 real-world and simulated demonstrations.">
+          <div class="paper-text">
+            <h3><a href="https://arxiv.org/abs/2611.39508">Robo-EMG: A Teleoperator EMG Dataset for Learning Robot Manipulation Policies</a></h3>
+            <p class="authors">Anupam Pani, <strong>Wenbo Li</strong>, Jiahao Zhang, Yuxian Li, Huang Jiangzixuan, Agastya Krish Baliga, Yanchao Yang</p>
+            <p class="venue">arXiv preprint · 2026</p>
+            <p>We paired 5,500 robot demonstrations with operators’ muscle signals. Training with these signals improved average success on nine real-world tasks from 40.9% to 58.9%.</p>
+            <div class="paper-links"><a href="https://arxiv.org/abs/2611.39508"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 3.5h13a2 2 0 0 1 2 2v15H6a3 3 0 0 1-3-3v-12a2 2 0 0 1 1-2Zm-.6 14c.3-.9 1.1-1.5 2.6-1.5h13M7 7h8"/></svg> arXiv</a><a href="https://arxiv.org/pdf/2611.39508"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2.5h8l4 4V21H6z"/><path d="M14 3v5h4M9 12h6m-6 4h6"/></svg> PDF</a>
+              <details id="citation"><summary><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m8 7-5 5 5 5m8-10 5 5-5 5m-3-13-3 16"/></svg> BibTeX</summary>
+                <div class="citation-box"><button type="button" hidden id="copy">Copy citation</button><span class="sr" role="status" id="copy-status"></span><pre><code id="bibtex">@misc{pani2026roboemg,
+  title = {{Robo-EMG}: A Teleoperator EMG Dataset for Learning Robot Manipulation Policies},
+  author = {Anupam Pani and Wenbo Li and Jiahao Zhang and Yuxian Li and Huang Jiangzixuan and Agastya Krish Baliga and Yanchao Yang},
+  year = {2026},
+  eprint = {2611.39508},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.RO},
+  url = {https://arxiv.org/abs/2611.39508}
+}</code></pre></div>
+              </details>
+            </div>
+          </div>
+        </article>
+      </section>
+  </main>
+  <footer><div class="foot"><span>© 2026 Wenbo Li</span><span>Hong Kong</span></div></footer>
+</body>
+</html>
